@@ -187,6 +187,7 @@ Firestore como banco de dados na nuvem.
 |---|---|
 | `index.html` | O painel em si — é o único arquivo que precisa ser publicado. |
 | `logo-esquerda.png`, `logo-direita.png` | Logos exibidas no cabeçalho: Poder Judiciário de Mato Grosso (esquerda) e Fundação Dom Cabral (direita). Para trocar a marca no futuro, basta substituir estes dois arquivos, mantendo os mesmos nomes. |
+| `favicon.svg`, `favicon-32.png` | Ícone dos Painéis Gerenciais na aba do navegador, copiado do repositório `padroes` (`marca/favicon.svg` e `marca/png/favicon-32.png`). |
 | `config.js` | Configuração do Firebase já preenchida com o projeto `painel-organograma`. |
 | `config.example.js` | Modelo em branco, útil se você reaproveitar este painel em outro projeto Firebase. |
 | `firestore.rules` | Regras de segurança do banco de dados (leia a seção de segurança). |
